@@ -1,0 +1,12 @@
+GET http://localhost:8080/api/flowers
+
+###
+POST http://localhost:8080/api/flowers
+Content-Type: application/json
+
+{
+  "sepalLength": 10,
+  "color": 0,
+  "price": 10,
+  "flowerType": 0
+}
